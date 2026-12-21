@@ -1,0 +1,29 @@
+{
+  "name": "vyomdrishti-forecast",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "deploy": "wrangler deploy",
+    "check": "wrangler deploy --dry-run"
+  },
+  "devDependencies": {
+    "miniflare": "5.20261216.0",
+    "wrangler": "4.176.0"
+  },
+  "cloudflare": {
+    "label": "VYOMDRISHTI Forecast",
+    "bindings": {
+      "METACULUS_TOKEN": {
+        "description": "Your Metaculus primary bot API token. Never use a human profile token."
+      },
+      "ACTIVATION": {
+        "description": "Set REGISTERED-FREE only after participation registration on Cloudflare Workers Free. OFF pauses forecasts."
+      }
+    }
+  }
+}

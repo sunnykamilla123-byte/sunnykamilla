@@ -1,0 +1,4 @@
+# Only enter the PRIMARY BOT token in Cloudflare's encrypted secret field.
+METACULUS_TOKEN=
+# After completing participation, on Workers Free only, set to REGISTERED-FREE.
+ACTIVATION=OFF
